@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-1 Fence | Perimeter Fencing Reimagined</title>
+    <!-- Use Tailwind CSS for a clean, responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Custom styles for a cleaner look */
+        .icon {
+            width: 2rem;
+            height: 2rem;
+        }
+        .gradient-bg {
+            background-image: linear-gradient(to right, #1d4ed8, #2563eb);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header Navigation (Optional, but good practice) -->
+    <header class="bg-gray-900 py-4 px-8 fixed top-0 w-full z-50 shadow-lg">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-50">A-1 Fence</a>
+            <!-- Desktop navigation links -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#offering" class="text-gray-300 hover:text-white transition-colors duration-300">Services</a>
+                <a href="#plans" class="text-gray-300 hover:text-white transition-colors duration-300">Pricing</a>
+                <a href="#testimonials" class="text-gray-300 hover:text-white transition-colors duration-300">Testimonials</a>
+                <a href="#cta" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-300">Book a Site Visit</a>
+            </div>
+            <!-- Mobile menu button (for a real site) -->
+            <button class="md:hidden text-gray-300 hover:text-white focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="h-6 w-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center text-center px-4 overflow-hidden">
+        <!-- Background Image/Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://placehold.co/1920x1080/0e1215/63707e?text=Urban+Fencing+Solutions" alt="Modern urban fence at a high-rise residential complex" class="w-full h-full object-cover opacity-50">
+            <div class="absolute inset-0 bg-gray-900 opacity-75"></div>
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-4xl mx-auto space-y-6">
+            <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">Perimeter Fencing Reimagined</h1>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-2xl mx-auto">From protection to partnership — recurring services, smarter fences, and shared value.</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-8">
+                <a href="#cta" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg shadow-xl transition-transform transform hover:scale-105 duration-300">Book a Free Site Assessment</a>
+                <a href="#offering" class="bg-transparent border border-gray-400 text-gray-200 hover:bg-gray-800 py-3 px-8 rounded-lg transition-colors duration-300">Explore Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Offering Section -->
+    <section id="offering" class="py-20 px-4 md:px-8">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-50 mb-4">Our Core Offering</h2>
+                <p class="text-lg text-gray-400 max-w-3xl mx-auto">The standard Fence-as-a-Service plan provides everything you need for a modern, hassle-free perimeter solution.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature Card 1 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg transition-transform hover:scale-105 duration-300">
+                    <div class="flex items-center justify-center mb-4">
+                        <svg class="icon text-blue-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2a8 8 0 100 16 8 8 0 000-16zM6 10a4 4 0 118 0 4 4 0 01-8 0z"></path>
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM6 10a4 4 0 118 0 4 4 0 01-8 0z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">Design, Installation & Materials</h3>
+                    <p class="text-gray-400 text-center">Expertly engineered and installed fencing tailored to your property.</p>
+                </div>
+                <!-- Feature Card 2 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg transition-transform hover:scale-105 duration-300">
+                    <div class="flex items-center justify-center mb-4">
+                        <svg class="icon text-blue-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V5.75A.75.75 0 0110 5zm.22 8.78a.75.75 0 01-1.44 0L8.7 13.52l.06-.06a.75.75 0 011.08 1.06L9.5 14.5l-.06-.06a.75.75 0 01-.22-.53z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">Long-Term Maintenance</h3>
+                    <p class="text-gray-400 text-center">Proactive painting, cleaning, and minor repairs to ensure longevity.</p>
+                </div>
+                <!-- Feature Card 3 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg transition-transform hover:scale-105 duration-300">
+                    <div class="flex items-center justify-center mb-4">
+                        <svg class="icon text-blue-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2a8 8 0 100 16 8 8 0 000-16zm-5 8a5 5 0 1110 0 5 5 0 01-10 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">Smart Safety Integration</h3>
+                    <p class="text-gray-400 text-center">Childproof edges and basic access control for enhanced security and peace of mind.</p>
+                </div>
+                <!-- Feature Card 4 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg transition-transform hover:scale-105 duration-300">
+                    <div class="flex items-center justify-center mb-4">
+                        <svg class="icon text-green-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V5.75A.75.75 0 0110 5zm.22 8.78a.75.75 0 01-1.44 0L8.7 13.52l.06-.06a.75.75 0 011.08 1.06L9.5 14.5l-.06-.06a.75.75 0 01-.22-.53z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-2 text-center">Optional Revenue Sharing</h3>
+                    <p class="text-gray-400 text-center">Generate income from advertising rights on your fence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add-On Services Section -->
+    <section id="upgrades" class="py-20 px-4 md:px-8 bg-gray-800">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-50 mb-4">Modular Upgrades</h2>
+                <p class="text-lg text-gray-400 max-w-3xl mx-auto">Enhance your perimeter with our modular, tech-enabled solutions.</p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+                <!-- Upgrade Card 1 -->
+                <div class="flex flex-col items-center text-center p-4 rounded-xl transition-transform hover:scale-105 duration-300">
+                    <svg class="w-12 h-12 mb-2 text-green-500" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-2-9h4v-2h-4v2zM12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z"/></svg>
+                    <p class="text-sm font-semibold text-gray-200">CCTV & Smart Surveillance</p>
+                </div>
+                <!-- Upgrade Card 2 -->
+                <div class="flex flex-col items-center text-center p-4 rounded-xl transition-transform hover:scale-105 duration-300">
+                    <svg class="w-12 h-12 mb-2 text-yellow-500" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 16H8v-2h3v2zm0-4H8v-2h3v2zm0-4H8V8h3v2zm0-4H8V4h3v2zm4 8h-3v-2h3v2zm0-4h-3v-2h3v2zm0-4h-3V8h3v2z"/></svg>
+                    <p class="text-sm font-semibold text-gray-200">Solar Panel Fencing</p>
+                </div>
+                <!-- Upgrade Card 3 -->
+                <div class="flex flex-col items-center text-center p-4 rounded-xl transition-transform hover:scale-105 duration-300">
+                    <svg class="w-12 h-12 mb-2 text-blue-500" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm-2 15H9c-1.1 0-2-.9-2-2v-4c0-1.1.9-2 2-2h1c1.1 0 2 .9 2 2v4c0 1.1-.9 2-2 2z"/></svg>
+                    <p class="text-sm font-semibold text-gray-200">Noise-Reducing Panels</p>
+                </div>
+                <!-- Upgrade Card 4 -->
+                <div class="flex flex-col items-center text-center p-4 rounded-xl transition-transform hover:scale-105 duration-300">
+                    <svg class="w-12 h-12 mb-2 text-green-600" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zM7 16c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm10 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm-5 0c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
+                    <p class="text-sm font-semibold text-gray-200">Vertical Green Wall Modules</p>
+                </div>
+                <!-- Upgrade Card 5 -->
+                <div class="flex flex-col items-center text-center p-4 rounded-xl transition-transform hover:scale-105 duration-300">
+                    <svg class="w-12 h-12 mb-2 text-blue-400" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm0 16c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7zM9 9h6v2H9V9zm0 4h6v2H9v-2z"/></svg>
+                    <p class="text-sm font-semibold text-gray-200">Community Branding & Ads</p>
+                </div>
+                <!-- Upgrade Card 6 -->
+                <div class="flex flex-col items-center text-center p-4 rounded-xl transition-transform hover:scale-105 duration-300">
+                    <svg class="w-12 h-12 mb-2 text-red-500" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15h4v-2h-4v2zm0-4h4v-2h-4v2zm0-4h4v-2h-4v2z"/></svg>
+                    <p class="text-sm font-semibold text-gray-200">Real-time Intrusion Detection (PIDS)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="plans" class="py-20 px-4 md:px-8">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-50 mb-4">Our Flexible Plans</h2>
+                <p class="text-lg text-gray-400 max-w-3xl mx-auto">Choose the plan that best fits your complex's needs and budget.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Plan 1: Basic Guard -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-700 hover:border-blue-600 transition-colors duration-300">
+                    <h3 class="text-2xl font-bold text-white mb-2">Basic Guard</h3>
+                    <p class="text-gray-400 mb-6">The essential foundation for a secure perimeter.</p>
+                    <ul class="space-y-3 text-gray-300 mb-8">
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Fence Design, Installation & Materials</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Standard Maintenance</li>
+                    </ul>
+                    <a href="#cta" class="w-full block text-center bg-transparent border border-blue-600 text-blue-600 font-semibold py-3 px-6 rounded-lg hover:bg-blue-600 hover:text-white transition-colors duration-300">Select Plan</a>
+                </div>
+                <!-- Plan 2: Smart Shield -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border border-blue-600 transition-colors duration-300 transform scale-105">
+                    <h3 class="text-2xl font-bold text-white mb-2">Smart Shield</h3>
+                    <p class="text-gray-400 mb-6">Integrate smart tech and revenue sharing into your perimeter.</p>
+                    <ul class="space-y-3 text-gray-300 mb-8">
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Everything in Basic Guard</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Smart Safety Integration</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Optional Revenue Sharing</li>
+                    </ul>
+                    <a href="#cta" class="w-full block text-center bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors duration-300">Select Plan</a>
+                </div>
+                <!-- Plan 3: Premium Edge -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-700 hover:border-blue-600 transition-colors duration-300">
+                    <h3 class="text-2xl font-bold text-white mb-2">Premium Edge</h3>
+                    <p class="text-gray-400 mb-6">The ultimate package with all features and concierge service.</p>
+                    <ul class="space-y-3 text-gray-300 mb-8">
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Everything in Smart Shield</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>All Add-On Services Included</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>Concierge Maintenance</li>
+                    </ul>
+                    <a href="#cta" class="w-full block text-center bg-transparent border border-gray-400 text-gray-400 font-semibold py-3 px-6 rounded-lg hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-colors duration-300">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 px-4 md:px-8 bg-gray-900">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-50 mb-4">What Our Clients Say</h2>
+                <p class="text-lg text-gray-400 max-w-3xl mx-auto">See how A-1 Fence is transforming security and value for our partners.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border-l-4 border-blue-600">
+                    <p class="text-xl italic text-gray-300 mb-4">"We no longer worry about fence upkeep — and now it pays us back!"</p>
+                    <p class="text-sm font-semibold text-gray-400">— Residential Complex Manager</p>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border-l-4 border-green-500">
+                    <p class="text-xl italic text-gray-300 mb-4">"A-1 Fence delivered a future-proof solution that not only secures our property but also adds value and modern aesthetics."</p>
+                    <p class="text-sm font-semibold text-gray-400">— A High-Rise Builder</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="cta" class="py-20 px-4 md:px-8 text-center bg-gray-900">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-4xl font-bold text-gray-50 mb-4">Ready to Evolve Your Perimeter?</h2>
+            <p class="text-lg text-gray-400 mb-8">Discover how our Fence-as-a-Service model can bring security, value, and peace of mind to your property.</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg shadow-xl transition-transform transform hover:scale-105 duration-300">Book a Free Site Assessment</a>
+                <a href="#" class="bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold py-3 px-8 rounded-lg transition-colors duration-300">Download Our 7-Year Fence Plan</a>
+                <a href="#" class="bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold py-3 px-8 rounded-lg transition-colors duration-300">See How Your Fence Can Earn for You</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer Section -->
+    <footer class="bg-gray-950 py-8 text-gray-400 text-center text-sm border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2024 A-1 Fence. All rights reserved.</p>
+            <div class="flex flex-wrap justify-center items-center gap-6 mt-4">
+                <!-- Differentiator Icons -->
+                <div class="flex flex-col items-center">
+                    <div class="w-12 h-12 flex items-center justify-center mb-2">
+                        <svg class="w-8 h-8 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 1.343 3 3v2.25c0 .328.272.573.626.347A10.665 10.665 0 0012 11.25V8zM12 8a3 3 0 00-3-3v3m3 0a3 3 0 013 3v3.75a3 3 0 01-3 3h-.75a3 3 0 01-3-3v-3.75a3 3 0 01-3-3"></path></svg>
+                    </div>
+                    <p class="text-xs">Zero Upfront CapEx</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-12 h-12 flex items-center justify-center mb-2">
+                        <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9l-5 5-5-5"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 15l-5 5-5-5"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21a9 9 0 01-9-9"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3a9 9 0 009 9"></path></svg>
+                    </div>
+                    <p class="text-xs">Earn From Your Fence</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-12 h-12 flex items-center justify-center mb-2">
+                        <svg class="w-8 h-8 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.85 1.879 2.394a1.724 1.724 0 00-.063 2.536c1.543 1.543-1.85 3.31-2.394 1.879a1.724 1.724 0 00-2.536-.063c-1.543 1.543-.85 3.31-2.394 1.879a1.724 1.724 0 00-2.536-.063c-1.543 1.543-3.31-.85-1.879-2.394a1.724 1.724 0 00-.063-2.536c-1.543-1.543 1.85-3.31 2.394-1.879a1.724 1.724 0 002.536-.063z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <p class="text-xs">Custom Upgrades Available</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
